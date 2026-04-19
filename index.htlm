@@ -779,113 +779,113 @@ lang=&quot;it&quot;&gt;<o:p></o:p></span></p>
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'>&lt;head&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;meta charset=&quot;UTF-8&quot;&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;meta charset=&quot;UTF-8&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;meta name=&quot;viewport&quot;
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;meta name=&quot;viewport&quot;
 content=&quot;width=device-width, initial-scale=1.0&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;title&gt;Do it! - Cloud Edition&lt;/title&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;title&gt;Do it! - Cloud Edition&lt;/title&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;script
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;script
 src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;link rel=&quot;stylesheet&quot;
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;link rel=&quot;stylesheet&quot;
 href=&quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;link
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;link
 href=&quot;https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&amp;display=swap&quot;
 rel=&quot;stylesheet&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;script
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;script
 src=&quot;https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js&quot;&gt;&lt;/script&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;script&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;script&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>tailwind.config = {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>tailwind.config = {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>theme: {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>theme: {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span></span><span lang=FR
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span><span lang=FR
 style='mso-ansi-language:FR'>extend: {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=FR style='mso-ansi-language:FR'><span
-style='mso-spacerun:yes'>                    </span>fontFamily: { sans:
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>fontFamily: { sans:
 ['Poppins', 'sans-serif'] },<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=FR style='mso-ansi-language:FR'><span
-style='mso-spacerun:yes'>                    </span></span><span lang=EN-GB
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span><span lang=EN-GB
 style='mso-ansi-language:EN-GB'>colors: { primary: '#8b5cf6', secondary:
 '#ec4899', dark: '#0f172a' }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;/script&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;/script&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;style&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;style&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>body { background:
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>body { background:
 radial-gradient(circle at top, #1e1b4b, #0f172a); min-height: 100vh; }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>.glass { background: rgba(255, 255,
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>.glass { background: rgba(255, 255,
 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255,
 0.1); }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>.tab-active { border-bottom: 2px solid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>.tab-active { border-bottom: 2px solid
 #ec4899; color: #ec4899; }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>@keyframes bounce-short {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>@keyframes bounce-short {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>0%, 100% { transform:
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>0%, 100% { transform:
 translateY(0); }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>50% { transform: translateY(-10px);
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>50% { transform: translateY(-10px);
 }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>.animate-bounce-short { animation:
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>.animate-bounce-short { animation:
 bounce-short 0.5s ease-in-out; }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>.loading-dots:after { content: ' .';
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>.loading-dots:after { content: ' .';
 animation: dots 1.5s steps(5, end) infinite; }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>@keyframes dots { 0%, 20% { content: '
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>@keyframes dots { 0%, 20% { content: '
 .'; } 40% { content: ' ..'; } 60% { content: ' ...'; } 80%, 100% { content: '';
 } }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;/style&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;/style&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'>&lt;/head&gt;<o:p></o:p></span></p>
 
@@ -895,1152 +895,1152 @@ class=&quot;text-white pb-10&quot;&gt;<o:p></o:p></span></p>
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;!-- Header --&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;!-- Header --&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;header class=&quot;p-6 flex
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;header class=&quot;p-6 flex
 justify-between items-center max-w-6xl mx-auto&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;h1 class=&quot;text-4xl font-black
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;h1 class=&quot;text-4xl font-black
 bg-clip-text text-transparent bg-gradient-to-r from-pink-400 to-violet-400
 tracking-tighter&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>DO IT!<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>DO IT!<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;/h1&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;/h1&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;div class=&quot;flex items-center
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;div class=&quot;flex items-center
 gap-3&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;span id=&quot;cloudStatus&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;span id=&quot;cloudStatus&quot;
 class=&quot;text-[10px] uppercase tracking-widest text-gray-500 flex
 items-center gap-1&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;i class=&quot;fa-solid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;i class=&quot;fa-solid
 fa-cloud&quot;&gt;&lt;/i&gt; &lt;span
 id=&quot;statusText&quot;&gt;Connessione...&lt;/span&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/span&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/span&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;openAdminModal()&quot; class=&quot;text-gray-400 hover:text-white
 transition-colors text-sm flex items-center gap-2 bg-white/5 px-3 py-2
 rounded-full border border-white/10&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;i class=&quot;fa-solid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;i class=&quot;fa-solid
 fa-user-shield&quot;&gt;&lt;/i&gt; Admin<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/button&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;/header&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;/header&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;main class=&quot;max-w-4xl mx-auto
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;main class=&quot;max-w-4xl mx-auto
 px-4&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span><o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span><o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;!-- SCHERMATA CARICAMENTO --&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;!-- SCHERMATA CARICAMENTO --&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;div id=&quot;loadingScreen&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;div id=&quot;loadingScreen&quot;
 class=&quot;glass p-12 rounded-3xl text-center&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;i class=&quot;fa-solid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;i class=&quot;fa-solid
 fa-spinner fa-spin text-4xl text-violet-500 mb-4&quot;&gt;&lt;/i&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;p class=&quot;text-xl font-bold
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;p class=&quot;text-xl font-bold
 loading-dots&quot;&gt;Sincronizzazione dati cloud&lt;/p&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;!-- SCHERMATA GIOCO --&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;!-- SCHERMATA GIOCO --&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;div id=&quot;gameScreen&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;div id=&quot;gameScreen&quot;
 class=&quot;hidden space-y-6&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;div class=&quot;glass p-8
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div class=&quot;glass p-8
 rounded-3xl text-center shadow-2xl border border-white/10&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;h2 class=&quot;text-3xl
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;h2 class=&quot;text-3xl
 font-bold mb-6 italic text-gray-100&quot;&gt;Accetta la sfida?&lt;/h2&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span><o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;div class=&quot;grid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div class=&quot;grid
 grid-cols-1 md:grid-cols-2 gap-6 mb-8 text-left&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                        </span>&lt;label
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;label
 class=&quot;block text-sm font-semibold text-pink-300 mb-2 uppercase tracking-wider&quot;&gt;Numero
 Giocatori&lt;/label&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                        </span>&lt;div
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div
 class=&quot;flex items-center bg-black/40 rounded-xl overflow-hidden border
 border-white/10&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                            </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;changePlayers(-1)&quot; class=&quot;p-4
 hover:bg-white/10&quot;&gt;&lt;i class=&quot;fa-solid
 fa-minus&quot;&gt;&lt;/i&gt;&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                            </span>&lt;input
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;input
 type=&quot;number&quot; id=&quot;numPlayers&quot; value=&quot;2&quot;
 min=&quot;2&quot; class=&quot;w-full bg-transparent text-center font-bold
 text-xl outline-none&quot; readonly&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                            </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;changePlayers(1)&quot; class=&quot;p-4
 hover:bg-white/10&quot;&gt;&lt;i class=&quot;fa-solid
 fa-plus&quot;&gt;&lt;/i&gt;&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                        </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                        </span>&lt;label
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;label
 class=&quot;block text-sm font-semibold text-violet-300 mb-2 uppercase
 tracking-wider&quot;&gt;Scegli Categoria&lt;/label&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                        </span>&lt;select
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;select
 id=&quot;categorySelect&quot; class=&quot;w-full bg-black/40 border
 border-white/10 rounded-xl p-4 font-bold outline-none focus:border-pink-500
 appearance-none cursor-pointer&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>               </span><span
-style='mso-spacerun:yes'>             </span></span>&lt;!-- Popolato da Cloud
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â </span></span>&lt;!-- Popolato da Cloud
 --&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                       
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>&lt;/select&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                   
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>&lt;/div&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;estrai()&quot; class=&quot;w-full bg-gradient-to-r from-pink-500
 to-violet-600 p-5 rounded-2xl font-black text-2xl
 shadow-[0_0_25px_rgba(236,72,153,0.3)] hover:scale-[1.02] transition-transform
 active:scale-95&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>ESTRAI OBBLIGO!<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>ESTRAI OBBLIGO!<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;/button&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;div id=&quot;resultBox&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div id=&quot;resultBox&quot;
 class=&quot;hidden glass p-8 rounded-3xl text-center border-2
 border-pink-500/40 animate-bounce-short&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;p class=&quot;text-pink-400
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;p class=&quot;text-pink-400
 font-bold tracking-widest uppercase text-xs mb-2&quot;&gt;Estratto per
 te:&lt;/p&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;h3 id=&quot;resPlayer&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;h3 id=&quot;resPlayer&quot;
 class=&quot;text-4xl font-black mb-4&quot;&gt;Giocatore 1&lt;/h3&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;div class=&quot;bg-black/20
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div class=&quot;bg-black/20
 p-6 rounded-2xl italic text-xl border border-white/5 relative&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;i class=&quot;fa-solid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;i class=&quot;fa-solid
 fa-quote-left text-pink-500 mb-2 opacity-30 absolute -top-2 left-4
 text-3xl&quot;&gt;&lt;/i&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;p
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;p
 id=&quot;resDare&quot;&gt;...&lt;/p&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;!-- Tasto Condividi --&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;!-- Tasto Condividi --&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;div class=&quot;pt-10 flex
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div class=&quot;pt-10 flex
 justify-center&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;shareApp()&quot; class=&quot;flex items-center gap-3 bg-white/10
 hover:bg-white/20 border border-white/10 px-8 py-4 rounded-full transition-all
 group&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;i class=&quot;fa-solid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;i class=&quot;fa-solid
 fa-share-nodes text-pink-400 group-hover:scale-110
 transition-transform&quot;&gt;&lt;/i&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;span
 class=&quot;font-bold tracking-wide&quot;&gt;Condividi Do It!&lt;/span&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;/button&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span><o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span><o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;div id=&quot;shareToast&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div id=&quot;shareToast&quot;
 class=&quot;fixed bottom-10 left-1/2 -translate-x-1/2 bg-violet-600 text-white
 px-6 py-3 rounded-full font-bold shadow-2xl opacity-0 pointer-events-none
 transition-opacity&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span></span>Link copiato negli
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span>Link copiato negli
 appunti! <span lang=EN-GB style='font-family:"Segoe UI Emoji",sans-serif;
 mso-bidi-font-family:"Segoe UI Emoji";mso-ansi-language:EN-GB'>&#128640;</span><o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>           
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>&lt;/div&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;!-- PANNELLO ADMIN --&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;!-- PANNELLO ADMIN --&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;div id=&quot;adminPanel&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;div id=&quot;adminPanel&quot;
 class=&quot;hidden glass p-8 rounded-3xl mt-10 border
 border-violet-500/20&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;div class=&quot;flex
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div class=&quot;flex
 justify-between items-center mb-6 border-b border-white/10 pb-4&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;h2 class=&quot;text-2xl
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;h2 class=&quot;text-2xl
 font-extrabold flex items-center gap-2&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;i class=&quot;fa-solid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;i class=&quot;fa-solid
 fa-gears text-violet-400&quot;&gt;&lt;/i&gt; Gestione Admin<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;/h2&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/h2&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;closeAdminPanel()&quot; class=&quot;bg-red-500/10
 hover:bg-red-500/20 text-red-400 px-4 py-1 rounded-full text-sm font-bold
 transition-colors&quot;&gt;Chiudi&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;div class=&quot;flex gap-6
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div class=&quot;flex gap-6
 mb-6&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;switchTab('cat')&quot; id=&quot;tabCat&quot; class=&quot;pb-2
 font-bold tab-active&quot;&gt;Categorie&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;switchTab('dare')&quot; id=&quot;tabDare&quot; class=&quot;pb-2
 font-bold text-gray-500&quot;&gt;Obblighi&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;div id=&quot;contentCat&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div id=&quot;contentCat&quot;
 class=&quot;space-y-4&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;div class=&quot;flex
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div class=&quot;flex
 gap-2&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                   </span><span
-style='mso-spacerun:yes'> </span>&lt;input type=&quot;text&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â </span>&lt;input type=&quot;text&quot;
 id=&quot;newCatInput&quot; placeholder=&quot;Nuova categoria...&quot;
 class=&quot;flex-grow bg-black/40 border border-white/10 rounded-lg p-3
 outline-none&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;addCategory()&quot; class=&quot;bg-violet-600 px-6 rounded-lg
 font-bold&quot;&gt;Aggiungi&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;ul id=&quot;catList&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;ul id=&quot;catList&quot;
 class=&quot;space-y-2&quot;&gt;&lt;/ul&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;div id=&quot;contentDare&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div id=&quot;contentDare&quot;
 class=&quot;hidden space-y-4&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;div class=&quot;grid
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;div class=&quot;grid
 grid-cols-1 md:grid-cols-3 gap-3&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>              </span><span
-style='mso-spacerun:yes'>      </span>&lt;input type=&quot;text&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â </span>&lt;input type=&quot;text&quot;
 id=&quot;newDareInput&quot; placeholder=&quot;Testo penitenza...&quot;
 class=&quot;md:col-span-2 bg-black/40 border border-white/10 rounded-lg p-3
 outline-none&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;select
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;select
 id=&quot;newDareCatSelect&quot; class=&quot;bg-black/40 border border-white/10
 rounded-lg p-3 outline-none&quot;&gt;&lt;/select&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;addDare()&quot; class=&quot;w-full bg-pink-600 p-3 rounded-lg
 font-bold&quot;&gt;Salva Obbligo Cloud&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;ul id=&quot;dareList&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;ul id=&quot;dareList&quot;
 class=&quot;space-y-2 max-h-60 overflow-y-auto pr-2&quot;&gt;&lt;/ul&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;/main&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;/main&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;!-- Modal Login --&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;!-- Modal Login --&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;div id=&quot;loginModal&quot;
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;div id=&quot;loginModal&quot;
 class=&quot;fixed inset-0 bg-black/80 backdrop-blur-md flex items-center justify-center
 hidden z-50 p-4&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;div class=&quot;glass p-8
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;div class=&quot;glass p-8
 rounded-3xl max-w-sm w-full shadow-2xl&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;h3 class=&quot;text-xl
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;h3 class=&quot;text-xl
 font-bold mb-4 text-center&quot;&gt;Area Riservata&lt;/h3&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;input type=&quot;password&quot;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;input type=&quot;password&quot;
 id=&quot;adminPwd&quot; class=&quot;w-full bg-black/40 border border-white/20
 rounded-xl p-4 mb-4 text-center&quot; placeholder=&quot;Password
 Admin&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;checkAuth()&quot; class=&quot;w-full bg-violet-600 p-4 rounded-xl
 font-bold&quot;&gt;Accedi&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;toggleModal('loginModal', false)&quot; class=&quot;w-full mt-4
 text-gray-500 text-sm&quot;&gt;Indietro&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;/div&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;/div&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;!-- Firebase SDK --&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;!-- Firebase SDK --&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;script type=&quot;module&quot;&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;script type=&quot;module&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>import { initializeApp } from
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>import { initializeApp } from
 &quot;https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js&quot;;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>import { getAuth, signInAnonymously,
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>import { getAuth, signInAnonymously,
 onAuthStateChanged, signInWithCustomToken } from
 &quot;https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js&quot;;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>import { getFirestore, doc, setDoc,
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>import { getFirestore, doc, setDoc,
 onSnapshot } from &quot;https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js&quot;;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>// Configurazione Firebase<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>// Configurazione Firebase<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>const firebaseConfig =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>const firebaseConfig =
 JSON.parse(__firebase_config);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>const app =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>const app =
 initializeApp(firebaseConfig);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>const auth = getAuth(app);<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>const auth = getAuth(app);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span></span>const db = getFirestore(app);<o:p></o:p></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span></span>const db = getFirestore(app);<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>// Regola 1:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>// Regola 1:
 Percorso Firestore obbligatorio<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>const appId = typeof __app_id !==
 'undefined' ? __app_id : 'do-it-party-app';<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>// Stato Locale<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>// Stato Locale<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>let cloudState = { categories: [],
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>let cloudState = { categories: [],
 dares: [] };<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>let userAuth = null;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>let userAuth = null;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span></span>// Inizializzazione
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span></span>// Inizializzazione
 Autenticazione<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>async function
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>async function
 initAuth() {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>try {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>if (typeof __initial_auth_token
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>if (typeof __initial_auth_token
 !== 'undefined' &amp;&amp; __initial_auth_token) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>await
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>await
 signInWithCustomToken(auth, __initial_auth_token);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>} else {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>} else {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>await
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>await
 signInAnonymously(auth);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>} catch (e) {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>} catch (e) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>console.error(&quot;Auth
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>console.error(&quot;Auth
 Error&quot;, e);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span></span>document.getElementById('statusText').innerText
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span>document.getElementById('statusText').innerText
 = &quot;Errore Connessione&quot;;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>onAuthStateChanged(auth, (user) =&gt; {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>onAuthStateChanged(auth, (user) =&gt; {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>userAuth = user;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>userAuth = user;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>if (userAuth) {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>if (userAuth) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>               
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('statusText').innerText = &quot;Cloud
 Online&quot;;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>startSync();<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>startSync();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>         </span><span
-style='mso-spacerun:yes'>   </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â Â Â </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>});<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>});<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>// Sincronizzazione Cloud<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>// Sincronizzazione Cloud<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>function startSync() {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>function startSync() {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>if (!userAuth) return;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>if (!userAuth) return;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const docRef = doc(db, 'artifacts',
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const docRef = doc(db, 'artifacts',
 appId, 'public', 'data', 'gameData', 'state');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span><o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span><o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>onSnapshot(docRef, (snapshot) =&gt;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>onSnapshot(docRef, (snapshot) =&gt;
 {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>if (snapshot.exists()) {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>if (snapshot.exists()) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>cloudState =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>cloudState =
 snapshot.data();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>} else {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>} else {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>cloudState = {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>cloudState = {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                        </span></span>categories:
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span>categories:
 [&quot;Standard&quot;, &quot;Divertente&quot;],<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                       
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>dares: [{ text: &quot;Fai un balletto senza musica&quot;, cat:
 &quot;Divertente&quot; }]<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                    </span>};<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>};<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                   
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>saveToCloud();<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>}<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>               
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>updateUI();<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>               
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('loadingScreen').classList.add('hidden');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>document.getElementById('gameScreen').classList.remove('hidden');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span></span>}, (err) =&gt; {<o:p></o:p></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span></span>}, (err) =&gt; {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>               
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>console.error(&quot;Errore Sincronizzazione:&quot;, err);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>document.getElementById('statusText').innerText
 = &quot;Errore Permessi&quot;;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>});<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>});<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>async function saveToCloud() {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>async function saveToCloud() {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>if (!userAuth) return;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>if (!userAuth) return;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>try {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>try {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>const docRef = doc(db,
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>const docRef = doc(db,
 'artifacts', appId, 'public', 'data', 'gameData', 'state');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span><span
-style='mso-spacerun:yes'>        </span>await setDoc(docRef, cloudState);<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â </span>await setDoc(docRef, cloudState);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>} catch (e) {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>} catch (e) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span></span>console.error(&quot;Errore
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span>console.error(&quot;Errore
 salvataggio Cloud:&quot;, e);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>// Condivisione<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>// Condivisione<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.shareApp = async () =&gt; {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.shareApp = async () =&gt; {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const shareData = {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const shareData = {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>title: 'Do It! - Party Game',<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>title: 'Do It! - Party Game',<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span></span>text: 'Guarda questo
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span>text: 'Guarda questo
 party game fantastico! Facciamo una sfida?',<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                </span>url:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>url:
 window.location.href<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>try {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>try {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>if (navigator.share) {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>if (navigator.share) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>             </span><span
-style='mso-spacerun:yes'>       </span>await navigator.share(shareData);<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â </span>await navigator.share(shareData);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span></span>} else {<o:p></o:p></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span>} else {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                    </span>//
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>//
 Fallback: copia negli appunti<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                   
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>const textArea = document.createElement(&quot;textarea&quot;);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>textArea.value =
 window.location.href;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>     </span><span
-style='mso-spacerun:yes'>               </span>document.body.appendChild(textArea);<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â </span>document.body.appendChild(textArea);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>textArea.select();<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>textArea.select();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                   
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.execCommand('copy');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                   
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.body.removeChild(textArea);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span><o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>const toast = document.getElementById('shareToast');<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>const toast = document.getElementById('shareToast');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                   
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>toast.classList.replace('opacity-0', 'opacity-100');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>setTimeout(() =&gt;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>setTimeout(() =&gt;
 toast.classList.replace('opacity-100', 'opacity-0'), 3000);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span></span>}<o:p></o:p></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span></span>}<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>} catch
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>} catch
 (err) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>               
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>console.log('Errore condivisione:', err);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>}<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>};<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>// UI &amp;
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>// UI &amp;
 Gestione Gioco<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>       
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â 
 </span>window.addCategory = async () =&gt; {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>const
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const
 input = document.getElementById('newCatInput');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>const val = input.value.trim();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>if (val &amp;&amp;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>if (val &amp;&amp;
 (!cloudState.categories || !cloudState.categories.includes(val))) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>if(!cloudState.categories)
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>if(!cloudState.categories)
 cloudState.categories = [];<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>               
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>cloudState.categories.push(val);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>input.value = &quot;&quot;;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>input.value = &quot;&quot;;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>await saveToCloud();<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>await saveToCloud();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.removeCat = async (index) =&gt;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.removeCat = async (index) =&gt;
 {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const catName =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const catName =
 cloudState.categories[index];<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>cloudState.categories.splice(index,
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>cloudState.categories.splice(index,
 1);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>cloudState.dares = (cloudState.dares
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>cloudState.dares = (cloudState.dares
 || []).filter(d =&gt; d.cat !== catName);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>await saveToCloud();<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>await saveToCloud();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.addDare = async () =&gt; {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.addDare = async () =&gt; {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const textInput =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const textInput =
 document.getElementById('newDareInput');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const text =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const text =
 textInput.value.trim();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const cat =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const cat =
 document.getElementById('newDareCatSelect').value;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>if (text &amp;&amp; cat) {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>if (text &amp;&amp; cat) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>if (!cloudState.dares)
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>if (!cloudState.dares)
 cloudState.dares = [];<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>cloudState.dares.push({ text,
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>cloudState.dares.push({ text,
 cat });<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>textInput.value = &quot;&quot;;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>textInput.value = &quot;&quot;;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>await saveToCloud();<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>await saveToCloud();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.removeDare = async (index) =&gt;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.removeDare = async (index) =&gt;
 {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>cloudState.dares.splice(index, 1);<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>cloudState.dares.splice(index, 1);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>await saveToCloud();<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>await saveToCloud();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.estrai = () =&gt; {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.estrai = () =&gt; {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const cat =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const cat =
 document.getElementById('categorySelect').value;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const players =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const players =
 document.getElementById('numPlayers').value;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const filtered = (cloudState.dares
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const filtered = (cloudState.dares
 || []).filter(d =&gt; d.cat === cat);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           </span><span
-style='mso-spacerun:yes'> </span></span>if (filtered.length === 0) {<o:p></o:p></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â </span></span>if (filtered.length === 0) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>               
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>alert(&quot;Nessun obbligo in questa categoria!&quot;);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>                </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span><span
 lang=EN-GB style='mso-ansi-language:EN-GB'>return;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const rP = Math.floor(Math.random()
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const rP = Math.floor(Math.random()
 * players) + 1;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const rD =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const rD =
 filtered[Math.floor(Math.random() * filtered.length)];<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('resPlayer').innerText = &quot;Giocatore &quot;
 + rP;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('resDare').innerText = rD.text;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('resultBox').classList.remove('hidden');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>confetti({ particleCount: 100,
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>confetti({ particleCount: 100,
 spread: 70, origin: { y: 0.6 } });<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>function updateUI() {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>function updateUI() {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const selGame =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const selGame =
 document.getElementById('categorySelect');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>selGame.innerHTML =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>selGame.innerHTML =
 (cloudState.categories || []).map(c =&gt; `&lt;option
 value=&quot;${c}&quot;&gt;${c}&lt;/option&gt;`).join('');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span><o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span><o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const selAdmin =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const selAdmin =
 document.getElementById('newDareCatSelect');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>selAdmin.innerHTML =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>selAdmin.innerHTML =
 (cloudState.categories || []).map(c =&gt; `&lt;option
 value=&quot;${c}&quot;&gt;${c}&lt;/option&gt;`).join('');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const catList =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const catList =
 document.getElementById('catList');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>catList.innerHTML =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>catList.innerHTML =
 (cloudState.categories || []).map((c, i) =&gt; `<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;li class=&quot;flex
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;li class=&quot;flex
 justify-between items-center bg-white/5 p-3 rounded-lg border
 border-white/5&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                   
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>&lt;span&gt;${c}&lt;/span&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;removeCat(${i})&quot; class=&quot;text-red-500 hover:text-red-400
 p-2 transition-colors&quot;&gt;&lt;i class=&quot;fa-trash
 fa-solid&quot;&gt;&lt;/i&gt;&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;/li&gt;`).join('');<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/li&gt;`).join('');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const dareList =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const dareList =
 document.getElementById('dareList');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>dareList.innerHTML =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>dareList.innerHTML =
 (cloudState.dares || []).map((d, i) =&gt; `<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;li class=&quot;flex
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;li class=&quot;flex
 justify-between items-center bg-white/5 p-3 rounded-lg text-sm border
 border-white/5&quot;&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;span&gt;&lt;b
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;span&gt;&lt;b
 class=&quot;text-pink-400 mr-1&quot;&gt;[${d.cat}]&lt;/b&gt;
 ${d.text}&lt;/span&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                    </span>&lt;button
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;button
 onclick=&quot;removeDare(${i})&quot; class=&quot;text-red-500
 hover:text-red-400 p-2 transition-colors&quot;&gt;&lt;i class=&quot;fa-trash
 fa-solid&quot;&gt;&lt;/i&gt;&lt;/button&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>                </span>&lt;/li&gt;`).join('');<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/li&gt;`).join('');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>}<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>}<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.changePlayers = (v) =&gt; {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.changePlayers = (v) =&gt; {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>const i =
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>const i =
 document.getElementById('numPlayers');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span></span><span lang=FR
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span></span><span lang=FR
 style='mso-ansi-language:FR'>let n = parseInt(i.value) + v;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=FR style='mso-ansi-language:FR'><span
-style='mso-spacerun:yes'>            </span></span><span lang=EN-GB
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span></span><span lang=EN-GB
 style='mso-ansi-language:EN-GB'>if (n &gt;= 2) i.value = n;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.openAdminModal = () =&gt;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.openAdminModal = () =&gt;
 document.getElementById('loginModal').classList.remove('hidden');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.toggleModal = (id, s) =&gt;
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.toggleModal = (id, s) =&gt;
 document.getElementById(id).classList.toggle('hidden', !s);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.checkAuth = () =&gt; {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.checkAuth = () =&gt; {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>if
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>if
 (document.getElementById('adminPwd').value === &quot;admin&quot;) {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>               
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>window.toggleModal('loginModal', false);<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>               
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('adminPanel').classList.remove('hidden');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>         </span><span
-style='mso-spacerun:yes'>       </span>document.getElementById('gameScreen').classList.add('opacity-10',
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â  </span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â </span>document.getElementById('gameScreen').classList.add('opacity-10',
 'pointer-events-none');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>            </span>} else { alert(&quot;Password
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>} else { alert(&quot;Password
 Errata!&quot;); }<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.closeAdminPanel = () =&gt; {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.closeAdminPanel = () =&gt; {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('adminPanel').classList.add('hidden');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('gameScreen').classList.remove('opacity-10',
 'pointer-events-none');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>window.switchTab = (t) =&gt; {<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>window.switchTab = (t) =&gt; {<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('contentCat').classList.toggle('hidden', t !==
 'cat');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('contentDare').classList.toggle('hidden', t !==
 'dare');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('tabCat').classList.toggle('tab-active', t ===
 'cat');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>           
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â 
 </span>document.getElementById('tabDare').classList.toggle('tab-active', t ===
 'dare');<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>};<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>};<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>        </span>initAuth();<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>initAuth();<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'><span
-style='mso-spacerun:yes'>    </span>&lt;/script&gt;<o:p></o:p></span></p>
+style='mso-spacerun:yes'>Â Â Â  </span>&lt;/script&gt;<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=EN-GB style='mso-ansi-language:EN-GB'>&lt;/body&gt;<o:p></o:p></span></p>
 
